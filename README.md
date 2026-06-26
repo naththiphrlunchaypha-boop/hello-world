@@ -8,7 +8,7 @@ A simple Python greeter project.
 python greet.py
 ```
 
-## Fetures
+## Features
 
 - Greet the user by name
 - Show current date
